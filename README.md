@@ -12,7 +12,7 @@ Download from [Releases](../../releases), or [play it in a web browser](https://
 Images below are from the Commodore 64 version.
 
 ![Title](screenshots/snakedeath-c64-title.png)
-![Level 1](screenshots/snakedeath-c64-level1.gif)
+![Gameplay](screenshots/snakedeath-c64-gameplay.gif)
 
 ## How to play
 
