@@ -30,11 +30,11 @@ direction the snake is already going to speed it up.
 | Atari 800 / XL / XE | `SnakeDeath.atr` | Self-booting disk: insert it and switch on |
 | Amiga | `SnakeDeath.adf` | Self-booting disk: insert it and switch on |
 | Atari ST | `SnakeDeath.st` | Self-booting disk: insert it and switch on |
-| Linux x64 / arm64 | `SnakeDeath-linux-x64.zip`, `SnakeDeath-linux-arm64.zip` | Unzip and run `snakedeath-x64` or `snakedeath-arm64`; nothing to install |
+| Linux x64 / arm64 | `SnakeDeath-linux-x64`, `SnakeDeath-linux-arm64`, and `sdmusic.wav` | Put `sdmusic.wav` in the same folder, `chmod +x` and run; nothing to install |
 | macOS 15 or later | `SnakeDeath-mac-unsigned.zip` | Unzip; the app is not signed by a developer certificate, so the first time: Control-click it, choose Open, then Open again |
-| Windows x64 / arm64 | `SnakeDeath-windows-x64.zip`, `SnakeDeath-windows-arm64.zip` | Unzip and run the exe |
+| Windows x64 / arm64 | `SnakeDeath-windows-x64.exe`, `SnakeDeath-windows-arm64.exe`, and `sdmusic.wav` | Put `sdmusic.wav` in the same folder and run the exe |
 
-On Linux and Windows, keep `sdmusic.wav` beside the program: it is the music. The Commodore 64, Atari 800, Amiga and
+`sdmusic.wav` is the music for Linux and Windows; without it the game is silent. The Commodore 64, Atari 800, Amiga and
 Atari ST versions have no music.
 
 ## Controls
