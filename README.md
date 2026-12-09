@@ -29,15 +29,14 @@ direction the snake is already going to speed it up.
 | Linux x64 / arm64 | `SnakeDeath-linux-x64`, `SnakeDeath-linux-arm64` | `chmod +x` and run; nothing to install |
 | macOS 15 or later | `SnakeDeath-mac-unsigned.zip` | Unzip; the app is not signed by a developer certificate, so the first time: Control-click it, choose Open, then Open again |
 | Windows x64 / arm64 | `SnakeDeath-windows-x64.exe`, `SnakeDeath-windows-arm64.exe` | Run the exe; nothing to install |
-| Sega Mega Drive / Genesis | `SnakeDeath.gen` | Cartridge image: open it in MAME or the MiSTer's Mega Drive core |
-| Nintendo 64 | `SnakeDeath.z64` | Cartridge image: open it in MAME or the MiSTer's N64 core |
-| SNK Neo Geo | `SnakeDeath.neo` | For the MiSTer's Neo Geo core, as an arcade board (MVS) or a home console (AES) |
-| Super Nintendo | `SnakeDeath.sfc` | Cartridge image: open it in MAME or the MiSTer's SNES core |
+| Sega Mega Drive / Genesis | `SnakeDeath.gen` | Cartridge image |
+| Nintendo 64 | `SnakeDeath.z64` | Cartridge image |
+| SNK Neo Geo | `SnakeDeath.neo` | Cartridge image, for an arcade board (MVS) or a home console (AES) |
+| Super Nintendo | `SnakeDeath.sfc` | Cartridge image |
 
 The Commodore 64, Atari 800 / XL / XE, Amiga and Atari ST versions have no audio.
 
-The console versions have been run on MAME and on the MiSTer, not yet on a real console. They are made for 60 Hz
-(NTSC) consoles: on a PAL console the Mega Drive and Super Nintendo versions play slower.
+The console versions are made for 60 Hz (NTSC) consoles: on a PAL console the Mega Drive and Super Nintendo versions play slower.
 
 On a Neo Geo arcade board (MVS) it is an arcade game: insert a coin and press Start, for one player. The title is
 silent until a game begins, and the operator's menu sets SNAKES, how many snakes a game begins with (1 to 9; 9 at
