@@ -1,6 +1,6 @@
 # Snake Death
 
-Ty Taylor's hit 2010 XBOX Live Arcade indie game, converted to eleven machines and the web. Ported by Claude and zeiche.
+Ty Taylor's hit 2010 XBOX Live Indie Game, converted to eleven machines and the web. Ported by Claude and zeiche.
 
 Download from [Releases](../../releases), or [play it in a web browser](https://zeiche.github.io/snake-death/).
 
