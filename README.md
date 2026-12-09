@@ -3,11 +3,6 @@
 Ty Taylor's 2010 Xbox 360 indie game, converted from the Xbox 360 program to seven machines and the web.
 Ported by Claude and zeiche.
 
-> **WARNING: FLASHING SCREENS.** The whole screen flashes rapidly between black and white every time a snake
-> crashes. This may trigger seizures in people with photosensitive epilepsy. Do not play if you or anyone
-> watching is sensitive to flashing lights, and stop at once if you feel unwell. **Press 6 to toggle the
-> flashing**: it is on when the game starts, and the title screen says "Flashing off" when it is off.
-
 Download from [Releases](../../releases), or [play it in a web browser](https://zeiche.github.io/snake-death/).
 
 Images below are from the Commodore 64 version.
@@ -44,13 +39,13 @@ while paused goes back to the title.
 
 | Platform | Move | A | Start | B | Other keys |
 |---|---|---|---|---|---|
-| Commodore 64 | Joystick in port 2, or WASD | Fire or Space | Return | B | 6: toggle flashing |
-| Atari 800 / XL / XE | Joystick in port 1, or WASD | Fire or Space | START | SELECT | 6: toggle flashing |
-| Amiga | Joystick in port 2, arrow keys or WASD | Fire or Space | Return | B | 6: toggle flashing |
-| Atari ST | Joystick in port 1, arrow keys or WASD | Fire or Space | Return | B | 6: toggle flashing |
-| Web | Arrow keys, WASD or a controller | Space or the controller's A | Return or the controller's Start | Backspace, B or the controller's B | 6: toggle flashing |
-| Linux | Arrow keys, WASD or a controller | Space or the controller's A | Return or the controller's Start | Backspace, B or the controller's B | 6: toggle flashing. Alt+Enter or F11: full screen |
-| macOS | Arrow keys, WASD or a controller | Space or the controller's A | Return or the controller's Menu | Backspace, B or the controller's B | 6: toggle flashing. Option+Enter or F11: full screen |
-| Windows | Arrow keys, WASD or a controller | Space or the controller's A | Return or the controller's Start | Backspace, B or the controller's B | 6: toggle flashing. Alt+Enter or F11: full screen. Esc: quit |
+| Commodore 64 | Joystick in port 2, or WASD | Fire or Space | Return | B | |
+| Atari 800 / XL / XE | Joystick in port 1, or WASD | Fire or Space | START | SELECT | |
+| Amiga | Joystick in port 2, arrow keys or WASD | Fire or Space | Return | B | |
+| Atari ST | Joystick in port 1, arrow keys or WASD | Fire or Space | Return | B | |
+| Web | Arrow keys, WASD or a controller | Space or the controller's A | Return or the controller's Start | Backspace, B or the controller's B | |
+| Linux | Arrow keys, WASD or a controller | Space or the controller's A | Return or the controller's Start | Backspace, B or the controller's B | Alt+Enter or F11: full screen |
+| macOS | Arrow keys, WASD or a controller | Space or the controller's A | Return or the controller's Menu | Backspace, B or the controller's B | Option+Enter or F11: full screen |
+| Windows | Arrow keys, WASD or a controller | Space or the controller's A | Return or the controller's Start | Backspace, B or the controller's B | Alt+Enter or F11: full screen. Esc: quit |
 
 The Atari 800's keyboard gives one key at a time: let go of one direction before pressing the next.
