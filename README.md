@@ -40,10 +40,9 @@ The Commodore 64, Atari 800 / XL / XE, Amiga and Atari ST versions have no audio
 
 The console versions are made for 60 Hz (NTSC) consoles: on a PAL console the Mega Drive and Super Nintendo versions play slower.
 
-The Neo Geo version runs on the home console (AES) and on the arcade board (MVS). On the AES it plays as the original.
-On the MVS it is an arcade game: insert a coin and press Player 1 Start, or with two or more credits Player 2 Start
-for two players taking turns. There is no pause. The operator's menu sets SNAKES, how many snakes a game begins with
-(1 to 9; 9 at first), and DEMO SOUND.
+Neo Geo: on the home console (AES) it plays as the original. On the arcade board (MVS) it is an arcade game: insert a
+coin and press Player 1 Start, or with two or more credits Player 2 Start for two players taking turns. There is no
+pause. The operator's menu sets SNAKES, how many snakes a game begins with (1 to 9; 9 at first), and DEMO SOUND.
 
 ## Controls
 
