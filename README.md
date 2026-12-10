@@ -47,8 +47,11 @@ for two players taking turns. There is no pause. The operator's menu sets SNAKES
 
 ## Controls
 
-On the title, left and right choose Play or About, and A or Start takes the choice. In a game, Start pauses, and B
-while paused goes back to the title.
+On the title, left and right choose Play or About, and A or Start takes the choice. A or B leaves the About page. In
+a game, A does nothing, Start pauses, and B while paused goes back to the title.
+
+The Neo Geo arcade board (MVS) is the exception: its title offers no choices and a game has no pause, so only the stick
+and the Player 1 and Player 2 Start buttons are used.
 
 | Platform | Move | A | Start | B | Other keys |
 |---|---|---|---|---|---|
@@ -62,7 +65,8 @@ while paused goes back to the title.
 | Windows | Arrow keys, WASD or a controller | Space or the controller's A | Return or the controller's Start | Backspace, B or the controller's B | Alt+Enter or F11: full screen. Esc: quit |
 | Sega Mega Drive / Genesis | D-pad | A | Start | B | |
 | Nintendo 64 | D-pad or the stick | A | Start | B | The first controller plays |
-| SNK Neo Geo | Stick | A | Start | B | One button at a time: two or more of A to D together count as none |
+| SNK Neo Geo, home console (AES) | Stick | A | Start | B | One button at a time: two or more of A to D together count as none |
+| SNK Neo Geo, arcade board (MVS) | Stick | not used | Player 1 Start or Player 2 Start begins a game | not used | |
 | Super Nintendo | D-pad | A | Start | B | |
 
 The Atari 800's keyboard gives one key at a time: let go of one direction before pressing the next.
