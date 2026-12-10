@@ -22,6 +22,9 @@ direction the snake is already going to speed it up.
 | Web | [zeiche.github.io/snake-death](https://zeiche.github.io/snake-death/) | Click or press a key. It needs a keyboard or a controller: there are no touch controls |
 | Commodore 64 | `SnakeDeath.prg` | Load it, then `RUN` |
 | Commodore 64 | `SnakeDeath.d64` | Disk image: `LOAD"*",8` then `RUN` |
+| Commodore 64 | `SnakeDeath.crt` | Cartridge image (EasyFlash): it starts by itself |
+| Commodore 64 | `SnakeDeath.tap` | Tape image: `LOAD` then `RUN` |
+| Commodore 64 | `SnakeDeath.wav` | The same tape as sound, to play into a datasette: `LOAD` then `RUN` |
 | Atari 800 / XL / XE | `SnakeDeath.atr` | Self-booting disk: insert it and switch on |
 | Amiga | `SnakeDeath.adf` | Self-booting disk: insert it and switch on |
 | Atari ST | `SnakeDeath.st` | Self-booting disk: insert it and switch on |
@@ -37,9 +40,10 @@ The Commodore 64, Atari 800 / XL / XE, Amiga and Atari ST versions have no audio
 
 The console versions are made for 60 Hz (NTSC) consoles: on a PAL console the Mega Drive and Super Nintendo versions play slower.
 
-On a Neo Geo arcade board (MVS) it is an arcade game: insert a coin and press Start, for one player. The title is
-silent until a game begins, and the operator's menu sets SNAKES, how many snakes a game begins with (1 to 9; 9 at
-first). The home console (AES) needs no coin.
+On a Neo Geo arcade board (MVS) it is an arcade game: insert a coin and press Player 1 Start, or with two credits
+Player 2 Start for two players taking turns. There is no pause. Between games the title, a demo and the About page
+take turns, and a coin brings back the title. The operator's menu sets SNAKES, how many snakes a game begins with (1 to
+9; 9 at first), and DEMO SOUND (off at first). The home console (AES) needs no coin and plays as the original.
 
 ## Controls
 
